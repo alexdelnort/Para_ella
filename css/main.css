@@ -1,0 +1,31 @@
+body {
+  display: flex;
+  background-color: black;
+  color: white;
+  font-family: 'Courier New', monospace;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+}
+
+.texto {
+  width: 40%;
+  padding: 40px;
+  font-size: 1.2em;
+  white-space: pre-wrap;
+}
+
+#dedicatoria {
+  border-right: 2px solid orange;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { border-color: transparent; }
+  50% { border-color: orange; }
+}
+
+canvas {
+  width: 60%;
+  height: 100%;
+}
