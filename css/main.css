@@ -1,31 +1,24 @@
 body {
-  display: flex;
-  background-color: black;
-  color: white;
-  font-family: 'Courier New', monospace;
-  height: 100vh;
   margin: 0;
   overflow: hidden;
+  animation: fondoTransicion 12s ease-in-out forwards;
+  background: linear-gradient(to bottom, #f6f4f7, #f6f4f7);
 }
 
-.texto {
-  width: 40%;
-  padding: 40px;
-  font-size: 1.2em;
-  white-space: pre-wrap;
+@keyframes fondoTransicion {
+  0%   { background: #f6f4f7; }
+  50%  { background: #fdf6e3; }
+  100% { background: #e0f7fa; }
 }
 
 #dedicatoria {
-  border-right: 2px solid orange;
-  animation: blink 0.7s infinite;
-}
-
-@keyframes blink {
-  0%, 100% { border-color: transparent; }
-  50% { border-color: orange; }
-}
-
-canvas {
-  width: 60%;
-  height: 100%;
+  position: absolute;
+  top: 70%;
+  width: 100%;
+  text-align: center;
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5em;
+  color: #6d4c41;
+  opacity: 0;
+  transition: opacity 3s ease-in-out;
 }
